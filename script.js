@@ -68,6 +68,7 @@ function initTheme() {
   });
 }
 
+
 // --- 3. Mobile Menu Navigation ---
 function initMobileMenu() {
   const menuBtn = document.getElementById("menu-btn");
